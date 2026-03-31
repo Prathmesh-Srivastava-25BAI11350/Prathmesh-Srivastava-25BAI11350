@@ -1,8 +1,17 @@
-## Hi there 👋
+## Hi there 👋 I'm Prathmesh Srivastava
 
+- BTech CSE(AIML)
+- VIT Bhopal
+- First Year
+
+## About Me
+Just someone passionate for learning new concepts to further improve my
+problem solving skills
+
+## Connect with me
+Linkdin: https://www.linkedin.com/in/prathmesh-srivastava-3897843bb/
 <!--
-**Prathmesh-Srivastava-25BAI11350/Prathmesh-Srivastava-25BAI11350** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+**Prathmesh-Srivastava-25BAI11350/Prathmesh-Srivastava-25BAI11350** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profil
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
